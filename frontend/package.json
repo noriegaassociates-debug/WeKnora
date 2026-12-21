@@ -26,7 +26,7 @@
     "tdesign-icons-vue-next": "^0.4.1",
     "tdesign-vue-next": "^1.17.2",
     "vue": "^3.5.13",
-    "vue-i18n": "^11.1.12",
+    "vue-i18n": "^11.5.3",
     "vue-router": "^4.5.0",
     "webpack": "^5.94.0",
     "xlsx": "file:./packages/xlsx-0.20.2.tgz"
